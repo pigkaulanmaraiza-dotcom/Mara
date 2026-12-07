@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects | Maraiza U. Pigkaulan</title>
+  <meta name="description" content="Academic, web development, and creative projects by Maraiza U. Pigkaulan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/sunset3d.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="nav-brand">
+        <span class="nav-brand-dot" aria-hidden="true"></span>
+        <span>Maraiza<span class="text-gradient">.</span></span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="education.html" class="nav-link">Education</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode" aria-pressed="false">🌙</button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="navMenu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-section">
+      <div class="container">
+        <div class="page-header">
+          <span class="page-eyebrow">My Projects / Works</span>
+          <h1>Featured <span class="text-gradient">Projects &amp; Outputs</span></h1>
+          <p class="page-subtitle">
+            Academic, web development, and creative digital outputs. Use the filter buttons below to sort by category.
+          </p>
+        </div>
+
+        <!-- Interactive Project Filter Bar (js/projects.js) -->
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web Development</button>
+          <button type="button" class="filter-btn" data-filter="creative" aria-pressed="false">Creative &amp; Media</button>
+          <button type="button" class="filter-btn" data-filter="academic" aria-pressed="false">Academic Lab</button>
+        </div>
+
+        <div class="grid-3">
+          <!-- Project 1 -->
+          <article class="card project-card" data-category="web,academic">
+            <img
+              src="assets/images/projects/project-1.svg"
+              alt="Screenshot of Responsive Personal Portfolio Website"
+              class="project-thumb"
+            >
+            <div class="project-body">
+              <h2>Personal Portfolio Website</h2>
+              <p>
+                A responsive 8-page personal portfolio developed for CpE Elective 1 featuring semantic HTML5,
+                modular CSS3 with Light/Dark theme persistence, animated skill bars, project filtering, and form validation.
+              </p>
+              <p class="project-role"><strong>Role:</strong> Lead Designer &amp; Front-End Developer</p>
+              <ul class="badge-list" style="margin-top: auto; padding-top: 0.5rem;">
+                <li class="badge">HTML5</li>
+                <li class="badge">CSS3</li>
+                <li class="badge">JavaScript</li>
+                <li class="badge">Responsive UI</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card" data-category="web,creative">
+            <img
+              src="assets/images/projects/project-2.svg"
+              alt="Screenshot of Cafe & Lifestyle Vlog Content Hub"
+              class="project-thumb"
+            >
+            <div class="project-body">
+              <h2>Cafe &amp; Lifestyle Vlog Hub</h2>
+              <p>
+                A curated visual showcase concept highlighting cafe-hopping photography, edited short-form vlogs,
+                and affiliate product recommendations tailored for social media audiences.
+              </p>
+              <p class="project-role"><strong>Role:</strong> Content Creator, Photo/Video Editor &amp; UI Designer</p>
+              <ul class="badge-list" style="margin-top: auto; padding-top: 0.5rem;">
+                <li class="badge">HTML5</li>
+                <li class="badge">CSS Grid</li>
+                <li class="badge">Photo/Video Editing</li>
+                <li class="badge">Affiliate Media</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="card project-card" data-category="academic,web">
+            <img
+              src="assets/images/projects/project-3.svg"
+              alt="Screenshot of CpE Student Records Lab Prototype"
+              class="project-thumb"
+            >
+            <div class="project-body">
+              <h2>Student Inquiry &amp; Records Prototype</h2>
+              <p>
+                A Computer Engineering laboratory output demonstrating structured HTML tables, accessible input forms,
+                clean layout styling, and JavaScript client-side validation for organizing student entries.
+              </p>
+              <p class="project-role"><strong>Role:</strong> BS CpE Student Developer</p>
+              <ul class="badge-list" style="margin-top: auto; padding-top: 0.5rem;">
+                <li class="badge">HTML Forms &amp; Tables</li>
+                <li class="badge">CSS3</li>
+                <li class="badge">JS Validation</li>
+                <li class="badge">UI Design</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Maraiza U. Pigkaulan. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top">&uarr;</button>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/sunset.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>

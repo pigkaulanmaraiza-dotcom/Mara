@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Best in Culminating Activity Award">
+  <defs>
+    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="55%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="#FDF2F8"/>
+  <rect x="24" y="24" width="592" height="352" rx="16" fill="#FFFFFF" stroke="url(#c2)" stroke-width="6"/>
+  <rect x="38" y="38" width="564" height="324" rx="10" fill="none" stroke="#FED7AA" stroke-width="2"/>
+  <text x="320" y="108" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#EA580C">SPECIAL RECOGNITION</text>
+  <text x="320" y="174" text-anchor="middle" font-family="Georgia, serif" font-size="31" font-weight="700" fill="#1E1336">Best in Culminating Activity</text>
+  <text x="320" y="224" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" fill="#3B2854">Awarded to Maraiza U. Pigkaulan</text>
+  <text x="320" y="266" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#5C4675">Columbio National High School • Senior High School</text>
+  <circle cx="320" cy="318" r="24" fill="url(#c2)"/>
+  <text x="320" y="325" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="18" fill="#FFFFFF">★</text>
+</svg>

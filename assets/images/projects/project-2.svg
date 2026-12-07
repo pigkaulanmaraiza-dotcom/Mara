@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Cafe Vlog and Affiliate Showcase Preview">
+  <defs>
+    <linearGradient id="sun2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="52%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#sun2)"/>
+  <rect x="44" y="44" width="552" height="312" rx="18" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="68" y="74" width="158" height="190" rx="14" fill="#FFF7ED"/>
+  <rect x="241" y="74" width="158" height="190" rx="14" fill="#FDF2F8"/>
+  <rect x="414" y="74" width="158" height="190" rx="14" fill="#EEF2FF"/>
+  <circle cx="147" cy="164" r="34" fill="#FDBA74"/>
+  <circle cx="320" cy="164" r="34" fill="#F472B6"/>
+  <polygon points="311,148 311,180 338,164" fill="#FFFFFF"/>
+  <circle cx="493" cy="164" r="34" fill="#818CF8"/>
+  <text x="320" y="314" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="15" font-weight="700" fill="#1E1336">Cafe &amp; Lifestyle Vlog Hub</text>
+  <text x="320" y="336" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" fill="#5C4675">Cafe Photography • Video Edits • Affiliate Picks</text>
+</svg>

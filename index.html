@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maraiza U. Pigkaulan | Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Maraiza U. Pigkaulan, 3rd-Year BS Computer Engineering student at Sultan Kudarat State University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/sunset3d.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="nav-brand">
+        <span class="nav-brand-dot" aria-hidden="true"></span>
+        <span>Maraiza<span class="text-gradient">.</span></span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="education.html" class="nav-link">Education</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode" aria-pressed="false">🌙</button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="navMenu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-greeting" id="dynamicGreeting">Welcome to my portfolio</span>
+          <h1>Hi, I'm <span class="text-gradient">Maraiza U. Pigkaulan</span></h1>
+          <p class="hero-course">BS Computer Engineering (BS CpE) &mdash; 3rd Year</p>
+          <p class="hero-bio">
+            A dedicated Computer Engineering student, creative content creator, certified lash &amp; makeup artist,
+            and proud <strong>breadwinner of my family</strong>. Driven by resilience and purpose, I am building
+            my technical skills to become an international Software Engineer and create a brighter future for the people I love.
+          </p>
+
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+                <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+                <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+                <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+              </svg>
+              <span>View My Portfolio</span>
+              <svg class="btn-icon-shift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m13 6 6 6-6 6"/>
+              </svg>
+            </a>
+
+            <a href="contact.html" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2.5"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg>
+              <span>Contact Me</span>
+            </a>
+
+            <a href="resume.html" class="btn btn-outline">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <path d="M14 2v6h6"/>
+                <path d="M8 13h8"/>
+                <path d="M8 17h5"/>
+              </svg>
+              <span>View Resume</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual profile-3d-wrapper">
+          <div class="profile-3d-stage" data-profile-3d aria-label="Interactive 3D Portrait of Maraiza U. Pigkaulan">
+            <div class="profile-3d-floor-shadow" aria-hidden="true"></div>
+
+            <div class="profile-3d-card">
+              <!-- Layer 0: 3D Physical Depth Rim -->
+              <div class="profile-3d-depth-rim" aria-hidden="true"></div>
+
+              <!-- Layer 1: Animated Indigo-Violet Studio Backdrop -->
+              <div class="profile-3d-backdrop" aria-hidden="true">
+                <div class="profile-3d-grid"></div>
+                <div class="profile-3d-ring"></div>
+                <div class="profile-3d-orb profile-3d-orb--one"></div>
+                <div class="profile-3d-orb profile-3d-orb--two"></div>
+                <div class="profile-3d-glare"></div>
+              </div>
+
+              <!-- Layer 2: Pop-Out 3D Portrait Cutout -->
+              <figure class="profile-3d-subject">
+                <img
+                  src="assets/images/profile-cutout.png"
+                  alt="Professional 3D portrait of Maraiza U. Pigkaulan"
+                  class="profile-3d-cutout"
+                >
+              </figure>
+
+              <!-- Layer 3: Foreground Floating 3D Glass Badges -->
+              <div class="profile-3d-badge profile-3d-badge--top" aria-hidden="true">
+                <span class="profile-3d-badge-dot"></span>
+                <span>BS CpE &bull; 3rd Year</span>
+              </div>
+
+              <div class="profile-3d-badge profile-3d-badge--bottom" aria-hidden="true">
+                <span class="profile-3d-badge-dot"></span>
+                <span>Aspiring Software Engineer</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3D Social Icons Dock (Facebook, Instagram, TikTok) -->
+          <div class="social-3d-dock" aria-label="Social Media Profiles">
+            <a
+              href="https://www.facebook.com/share/1cFb4rQL1t/?mibextid=wwXIfr"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-3d-btn social-3d-btn--fb"
+              aria-label="Visit Maraiza on Facebook"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V22h3.3z"/>
+              </svg>
+              <span class="social-3d-tooltip">Facebook</span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/engr._mara?cnvx=MXNvZm5yYTd2eXFnaw==&utm_source=ig_contact_invite"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-3d-btn social-3d-btn--ig"
+              aria-label="Visit Maraiza on Instagram"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/>
+                <circle cx="12" cy="12" r="4.2"/>
+                <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/>
+              </svg>
+              <span class="social-3d-tooltip">Instagram</span>
+            </a>
+
+            <a
+              href="https://www.tiktok.com/@raizzy16?_r=1&_t=ZS-9C132JQcBBY"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-3d-btn social-3d-btn--tt"
+              aria-label="Visit Maraiza on TikTok"
+            >
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M16.6 5.8c-.9-.7-1.5-1.7-1.7-2.8h-2.9v11.6a2.4 2.4 0 1 1-1.7-2.3V9.3a5.4 5.4 0 1 0 4.6 5.3V8.8a6.7 6.7 0 0 0 3.9 1.3V7.2a4 4 0 0 1-2.2-1.4z" fill="#25F4EE" transform="translate(-0.7, -0.5)"/>
+                <path d="M16.6 5.8c-.9-.7-1.5-1.7-1.7-2.8h-2.9v11.6a2.4 2.4 0 1 1-1.7-2.3V9.3a5.4 5.4 0 1 0 4.6 5.3V8.8a6.7 6.7 0 0 0 3.9 1.3V7.2a4 4 0 0 1-2.2-1.4z" fill="#FE2C55" transform="translate(0.7, 0.5)"/>
+                <path d="M16.6 5.8c-.9-.7-1.5-1.7-1.7-2.8h-2.9v11.6a2.4 2.4 0 1 1-1.7-2.3V9.3a5.4 5.4 0 1 0 4.6 5.3V8.8a6.7 6.7 0 0 0 3.9 1.3V7.2a4 4 0 0 1-2.2-1.4z" fill="#FFFFFF"/>
+              </svg>
+              <span class="social-3d-tooltip">TikTok</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" aria-labelledby="highlights-heading">
+      <div class="container">
+        <div class="page-header">
+          <span class="page-eyebrow">Quick Overview</span>
+          <h2 id="highlights-heading">Explore My Digital Profile</h2>
+          <p class="page-subtitle">
+            Learn more about my academic journey, technical and creative skills, projects, and aspirations.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>About &amp; Mission</h3>
+            <p style="margin-block: 0.65rem 1rem;">
+              From Columbio, Sultan Kudarat to aspiring Software Engineer in Australia &mdash; discover my story and personal mission.
+            </p>
+            <a href="about.html">Read About Me &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>Tech &amp; Creative Skills</h3>
+            <p style="margin-block: 0.65rem 1rem;">
+              Blending front-end web development (HTML, CSS, JavaScript) with photo/video editing, vlogging, and certified beauty artistry.
+            </p>
+            <a href="skills.html">Explore My Skills &rarr;</a>
+          </article>
+
+          <article class="card">
+            <h3>Projects &amp; Achievements</h3>
+            <p style="margin-block: 0.65rem 1rem;">
+              Browse my web development projects, academic recognitions, and professional certifications.
+            </p>
+            <a href="projects.html">View My Works &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Maraiza U. Pigkaulan. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top">&uarr;</button>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/sunset.js"></script>
+  <script src="js/greeting.js"></script>
+  <script src="js/profile3d.js"></script>
+</body>
+</html>

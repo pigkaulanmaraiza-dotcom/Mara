@@ -1,0 +1,403 @@
+/* ==========================================================================
+   sunset3d.css — Layered 2D Sunset Background + Universal 3D Card & 2D Reveal
+   Provides a living 2D illustrated sunset sky behind every page and adds
+   tactile 3D tilt depth + smooth 2D scroll-reveal motion across all 8 pages.
+   ========================================================================== */
+
+/* Keep all page content cleanly layered above the fixed 2D Sunset Scene */
+.site-header,
+main,
+.site-footer,
+.scroll-top-btn,
+.modal-backdrop {
+  position: relative;
+  z-index: 2;
+}
+
+.site-header {
+  position: sticky;
+  z-index: 1000;
+}
+
+.scroll-top-btn {
+  position: fixed;
+  z-index: 900;
+}
+
+.modal-backdrop {
+  position: fixed;
+  z-index: 2000;
+}
+
+/* ==========================================================================
+   1. Fixed 2D Illustrated Sunset Backdrop (Golden Hour + Twilight Dusk)
+   ========================================================================== */
+.sunset-scene {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    #4C3575 0%,
+    #884A8A 24%,
+    #D96B78 48%,
+    #F69D6E 72%,
+    #FDE1B4 100%
+  );
+  transition: background var(--transition-slow);
+}
+
+[data-theme="dark"] .sunset-scene {
+  background: linear-gradient(
+    180deg,
+    #090A1F 0%,
+    #1B143D 28%,
+    #3E1E5A 56%,
+    #7B2D59 78%,
+    #B44B4F 94%,
+    #D97742 100%
+  );
+}
+
+/* Subtle warm atmospheric mist overlay so foreground text always pops */
+.sunset-scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 250, 245, 0.32) 0%,
+    rgba(255, 246, 238, 0.44) 55%,
+    rgba(255, 244, 234, 0.56) 100%
+  );
+}
+
+[data-theme="dark"] .sunset-scrim {
+  background: linear-gradient(
+    180deg,
+    rgba(9, 10, 31, 0.42) 0%,
+    rgba(16, 12, 36, 0.48) 60%,
+    rgba(20, 12, 34, 0.58) 100%
+  );
+}
+
+/* 2D Glowing Sunset Sun Orb + Rays */
+.sunset-sun-wrap {
+  position: absolute;
+  bottom: 13vh;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(360px, 56vw);
+  height: min(360px, 56vw);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform;
+}
+
+.sunset-sun-glow {
+  position: absolute;
+  inset: -38%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(254, 215, 170, 0.72) 0%,
+    rgba(251, 146, 60, 0.36) 42%,
+    rgba(236, 72, 153, 0.12) 68%,
+    transparent 80%
+  );
+  animation: sunPulse2d 7s ease-in-out infinite;
+}
+
+[data-theme="dark"] .sunset-sun-glow {
+  background: radial-gradient(
+    circle,
+    rgba(251, 146, 60, 0.5) 0%,
+    rgba(244, 114, 182, 0.24) 44%,
+    rgba(99, 102, 241, 0.1) 70%,
+    transparent 82%
+  );
+}
+
+.sunset-sun {
+  position: relative;
+  width: 58%;
+  height: 58%;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #FFF7D6 0%, #FDBA74 48%, #FB7185 100%);
+  box-shadow:
+    0 0 50px rgba(251, 146, 60, 0.6),
+    0 0 110px rgba(244, 114, 182, 0.35);
+}
+
+[data-theme="dark"] .sunset-sun {
+  background: linear-gradient(180deg, #FDBA74 0%, #F97316 50%, #BE185D 100%);
+  opacity: 0.72;
+}
+
+/* 2D Twinkling Twilight Stars (brighter in Dark Mode) */
+.sunset-stars {
+  position: absolute;
+  inset: 0 0 42% 0;
+  background-image:
+    radial-gradient(2px 2px at 12% 18%, rgba(255, 255, 255, 0.85), transparent),
+    radial-gradient(1.5px 1.5px at 28% 10%, rgba(255, 243, 224, 0.8), transparent),
+    radial-gradient(2px 2px at 46% 22%, rgba(255, 255, 255, 0.75), transparent),
+    radial-gradient(1.5px 1.5px at 67% 14%, rgba(254, 215, 170, 0.9), transparent),
+    radial-gradient(2px 2px at 82% 24%, rgba(255, 255, 255, 0.85), transparent),
+    radial-gradient(1.5px 1.5px at 91% 12%, rgba(244, 114, 182, 0.85), transparent),
+    radial-gradient(2px 2px at 18% 36%, rgba(255, 255, 255, 0.7), transparent),
+    radial-gradient(1.5px 1.5px at 74% 32%, rgba(255, 255, 255, 0.8), transparent);
+  opacity: 0.25;
+  animation: twinkle2d 5.5s ease-in-out infinite alternate;
+}
+
+[data-theme="dark"] .sunset-stars {
+  opacity: 0.9;
+}
+
+/* 2D Drifting Stylized Sunset Clouds */
+.sunset-cloud {
+  position: absolute;
+  border-radius: var(--radius-full);
+  background: linear-gradient(90deg, rgba(255, 237, 213, 0.55), rgba(251, 207, 232, 0.35));
+  filter: blur(1px);
+  will-change: transform;
+}
+
+[data-theme="dark"] .sunset-cloud {
+  background: linear-gradient(90deg, rgba(244, 114, 182, 0.22), rgba(129, 140, 248, 0.16));
+}
+
+.sunset-cloud--1 {
+  width: 220px;
+  height: 36px;
+  top: 15vh;
+  left: -12%;
+  animation: cloudDrift2d 42s linear infinite;
+}
+
+.sunset-cloud--2 {
+  width: 300px;
+  height: 44px;
+  top: 26vh;
+  left: -18%;
+  animation: cloudDrift2d 56s linear infinite -18s;
+}
+
+.sunset-cloud--3 {
+  width: 180px;
+  height: 28px;
+  top: 38vh;
+  left: -10%;
+  animation: cloudDrift2d 36s linear infinite -10s;
+}
+
+/* 2D Layered Vector Mountain Silhouettes along the bottom horizon */
+.sunset-mountains {
+  position: absolute;
+  left: -4%;
+  right: -4%;
+  bottom: -2px;
+  width: 108%;
+  height: clamp(130px, 24vh, 260px);
+  will-change: transform;
+}
+
+.sunset-mtn-far {
+  fill: rgba(126, 63, 133, 0.42);
+}
+
+.sunset-mtn-mid {
+  fill: rgba(88, 39, 108, 0.55);
+}
+
+.sunset-mtn-near {
+  fill: rgba(49, 24, 77, 0.68);
+}
+
+[data-theme="dark"] .sunset-mtn-far {
+  fill: rgba(74, 29, 86, 0.55);
+}
+
+[data-theme="dark"] .sunset-mtn-mid {
+  fill: rgba(36, 18, 62, 0.72);
+}
+
+[data-theme="dark"] .sunset-mtn-near {
+  fill: rgba(15, 11, 33, 0.88);
+}
+
+/* ==========================================================================
+   2. Glassmorphic Sunset Surfaces & 3D Interactive Cards (All 8 Pages)
+   ========================================================================== */
+.card,
+.resume-sheet,
+.table-wrapper,
+.site-footer {
+  background: var(--bg-surface);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-md);
+}
+
+.site-footer {
+  border-inline: none;
+  border-bottom: none;
+}
+
+.tilt-3d-card .about-portrait-img {
+  transform: translateZ(26px);
+}
+
+/* 3D Interactive Tilt Surface applied to cards via js/sunset.js */
+.tilt-3d-card {
+  position: relative;
+  transform-style: preserve-3d;
+  will-change: transform;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow var(--transition-base),
+              border-color var(--transition-base);
+}
+
+.tilt-3d-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    circle 220px at var(--card-glare-x, 50%) var(--card-glare-y, 30%),
+    rgba(255, 247, 237, 0.32) 0%,
+    rgba(251, 146, 60, 0.12) 45%,
+    transparent 75%
+  );
+  transition: opacity 220ms ease;
+}
+
+[data-theme="dark"] .tilt-3d-card::after {
+  background: radial-gradient(
+    circle 220px at var(--card-glare-x, 50%) var(--card-glare-y, 30%),
+    rgba(251, 146, 60, 0.22) 0%,
+    rgba(244, 114, 182, 0.1) 45%,
+    transparent 75%
+  );
+}
+
+.tilt-3d-card.is-tilting {
+  box-shadow: var(--shadow-lg);
+  border-color: var(--accent-primary);
+  border-color: color-mix(in srgb, var(--accent-primary) 55%, var(--border-color));
+}
+
+.tilt-3d-card.is-tilting::after {
+  opacity: 1;
+}
+
+/* Slight 3D Z-elevation for card headings & badges (skip overflow:hidden project cards for Firefox stability) */
+.tilt-3d-card:not(.project-card) h2,
+.tilt-3d-card:not(.project-card) h3,
+.tilt-3d-card:not(.project-card) .badge-list,
+.tilt-3d-card:not(.project-card) .timeline-year {
+  transform: translateZ(18px);
+}
+
+/* Fallback solid surfaces when OS/browser disables backdrop-filter transparency */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .site-header,
+  .site-footer,
+  .card,
+  .resume-sheet,
+  .table-wrapper,
+  .page-eyebrow,
+  .hero-greeting,
+  .btn-outline {
+    background-color: var(--bg-surface-solid);
+  }
+}
+
+/* Enhance Hero & Page Headers readability over the Sunset Sky */
+.page-header h1,
+.hero-content h1 {
+  text-shadow: 0 2px 18px rgba(255, 245, 238, 0.45);
+}
+
+[data-theme="dark"] .page-header h1,
+[data-theme="dark"] .hero-content h1 {
+  text-shadow: 0 4px 24px rgba(9, 10, 31, 0.75);
+}
+
+.page-eyebrow,
+.hero-greeting {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Subtle 2D Floating Badge Animation */
+.badge {
+  transition: transform var(--transition-fast), background-color var(--transition-fast);
+}
+
+.badge:hover {
+  transform: translateY(-2px) scale(1.03);
+}
+
+/* ==========================================================================
+   3. Smooth 2D Scroll-Reveal Animations
+   ========================================================================== */
+.reveal-2d {
+  opacity: 0;
+  transform: translateY(24px) scale(0.985);
+  transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1),
+              transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-2d.is-revealed {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* ==========================================================================
+   4. Keyframes (2D Ambient Sunset Motion)
+   ========================================================================== */
+@keyframes sunPulse2d {
+  0%, 100% { transform: scale(1); opacity: 0.92; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+
+@keyframes cloudDrift2d {
+  from { transform: translateX(0); }
+  to { transform: translateX(132vw); }
+}
+
+@keyframes twinkle2d {
+  0% { opacity: 0.35; }
+  100% { opacity: 0.95; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sunset-sun-glow,
+  .sunset-cloud,
+  .sunset-stars {
+    animation: none;
+  }
+
+  .reveal-2d {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Keep printed resume crisp white */
+@media print {
+  .sunset-scene {
+    display: none !important;
+  }
+}

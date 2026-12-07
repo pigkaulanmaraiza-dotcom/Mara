@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Personal Portfolio Website Preview">
+  <defs>
+    <linearGradient id="sun1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#312E81"/>
+      <stop offset="48%" stop-color="#DB2777"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="sunOrb1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#sun1)"/>
+  <circle cx="520" cy="90" r="68" fill="url(#sunOrb1)" opacity="0.45"/>
+  <rect x="44" y="44" width="552" height="312" rx="18" fill="#FFFFFF" opacity="0.94"/>
+  <rect x="68" y="72" width="120" height="16" rx="8" fill="#DB2777"/>
+  <rect x="420" y="72" width="152" height="14" rx="7" fill="#FDE68A"/>
+  <rect x="68" y="128" width="260" height="24" rx="6" fill="#1E1336"/>
+  <rect x="68" y="168" width="220" height="14" rx="6" fill="#9D84B7"/>
+  <rect x="68" y="194" width="190" height="14" rx="6" fill="#9D84B7"/>
+  <rect x="68" y="236" width="128" height="36" rx="10" fill="url(#sun1)"/>
+  <rect x="410" y="116" width="156" height="188" rx="18" fill="url(#sun1)" opacity="0.92"/>
+  <circle cx="488" cy="186" r="34" fill="#FFF7ED" opacity="0.9"/>
+  <path d="M442 292 C442 246 534 246 534 292" fill="#FFF7ED" opacity="0.9"/>
+  <text x="320" y="336" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#BE185D">Project 1 — 2D/3D Sunset Personal Portfolio</text>
+</svg>

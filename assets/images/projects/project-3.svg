@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Student Portal Lab Prototype Preview">
+  <defs>
+    <linearGradient id="sun3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="55%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#FB923C"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#sun3)"/>
+  <rect x="44" y="44" width="552" height="312" rx="18" fill="#FFFFFF" opacity="0.95"/>
+  <rect x="72" y="76" width="496" height="36" rx="8" fill="#FDF2F8"/>
+  <rect x="72" y="128" width="496" height="28" rx="6" fill="#FFF7ED" stroke="#FED7AA"/>
+  <rect x="72" y="168" width="496" height="28" rx="6" fill="#FFF7ED" stroke="#FED7AA"/>
+  <rect x="72" y="208" width="496" height="28" rx="6" fill="#FFF7ED" stroke="#FED7AA"/>
+  <rect x="72" y="256" width="144" height="34" rx="8" fill="url(#sun3)"/>
+  <text x="320" y="332" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#7C3AED">Project 3 — CpE Student Records Lab Prototype</text>
+</svg>

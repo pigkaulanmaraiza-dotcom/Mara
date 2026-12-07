@@ -1,0 +1,232 @@
+/* ==========================================================================
+   responsive.css — Complete Multi-Device Breakpoints
+   Covers Large PC (>= 1440px), Laptop (<= 1200px), Tablet (<= 1080px),
+   Phone (<= 768px), Small Phone (<= 480px), and Print.
+   ========================================================================== */
+
+/* Large Desktop PC Monitors (1440px, 1920px, Ultrawide) */
+@media (min-width: 1440px) {
+  :root {
+    --container-max: 1240px;
+  }
+
+  .profile-3d-stage {
+    max-width: 400px;
+  }
+}
+
+/* Standard 13"-14" Laptops (keep all 8 navbar links comfortably on one row) */
+@media (max-width: 1200px) and (min-width: 1081px) {
+  .nav-link {
+    font-size: 0.88rem;
+    padding: 0.42rem 0.56rem;
+  }
+
+  .navbar {
+    gap: var(--space-sm);
+  }
+}
+
+/* Tablet & Compact Screens (Switch to Scrollable Dropdown Nav Drawer) */
+@media (max-width: 1080px) {
+  .grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-bio {
+    margin-inline: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Collapsible mobile/tablet menu anchored to sticky header (Chrome/Edge/Firefox safe) */
+  .nav-toggle {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .nav-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 999;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-xs);
+    max-height: calc(100vh - var(--header-height));
+    max-height: calc(100dvh - var(--header-height));
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: var(--space-md) var(--space-lg) var(--space-lg);
+    background: var(--bg-surface-solid);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-16px);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: transform var(--transition-base), opacity var(--transition-base),
+                visibility var(--transition-base);
+  }
+
+  .nav-menu.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .nav-link {
+    display: block;
+    min-height: 44px;
+    padding: 0.7rem 0.95rem;
+    font-size: 1rem;
+  }
+}
+
+/* Standard Phones (<= 768px) */
+@media (max-width: 768px) {
+  .container {
+    padding-inline: var(--space-md);
+  }
+
+  .page-section {
+    padding-block: var(--space-xl);
+  }
+
+  .hero {
+    padding-block: var(--space-xl);
+  }
+
+  .grid-2,
+  .grid-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-links {
+    justify-content: center;
+  }
+
+  .profile-3d-stage {
+    max-width: 300px;
+  }
+
+  .profile-3d-badge--top {
+    right: -4px;
+  }
+
+  .profile-3d-badge--bottom {
+    left: -4px;
+  }
+
+  .about-portrait-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Prevent mobile browser auto-zoom on form input focus */
+  .form-control {
+    font-size: 16px;
+  }
+
+  .scroll-top-btn {
+    bottom: 1.15rem;
+    right: 1.15rem;
+  }
+}
+
+/* Small Phones (320px - 480px) */
+@media (max-width: 480px) {
+  .container {
+    padding-inline: 0.9rem;
+  }
+
+  .card {
+    padding: 1.15rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn,
+  .resume-actions .btn {
+    width: 100%;
+  }
+
+  .profile-3d-stage {
+    max-width: 268px;
+  }
+
+  .profile-3d-badge {
+    font-size: 0.7rem;
+    padding: 0.36rem 0.7rem;
+  }
+
+  .profile-3d-badge--top {
+    top: 10px;
+    right: 0;
+  }
+
+  .profile-3d-badge--bottom {
+    bottom: 12px;
+    left: 0;
+  }
+
+  .timeline {
+    padding-left: 1.45rem;
+  }
+
+  .timeline::before {
+    left: 0.35rem;
+  }
+
+  .timeline-item::before {
+    left: -1.42rem;
+  }
+
+  .modal-backdrop {
+    padding: var(--space-md);
+  }
+}
+
+/* Print Styles for Resume Page */
+@media print {
+  .site-header,
+  .site-footer,
+  .resume-actions,
+  .scroll-top-btn {
+    display: none !important;
+  }
+
+  body {
+    background: #FFFFFF;
+    color: #000000;
+  }
+
+  .resume-sheet {
+    border: none;
+    box-shadow: none;
+    padding: 0;
+  }
+}

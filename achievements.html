@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Achievements &amp; Certificates | Maraiza U. Pigkaulan</title>
+  <meta name="description" content="Academic awards, recognitions, and professional certifications of Maraiza U. Pigkaulan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/sunset3d.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="nav-brand">
+        <span class="nav-brand-dot" aria-hidden="true"></span>
+        <span>Maraiza<span class="text-gradient">.</span></span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="education.html" class="nav-link">Education</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="achievements.html" class="nav-link">Achievements</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode" aria-pressed="false">🌙</button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle Navigation Menu" aria-expanded="false" aria-controls="navMenu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-section">
+      <div class="container">
+        <div class="page-header">
+          <span class="page-eyebrow">My Achievements &amp; Certificates</span>
+          <h1>Awards &amp; <span class="text-gradient">Certifications</span></h1>
+          <p class="page-subtitle">
+            Academic honors and certified skills earned along my journey. Click any card to inspect a larger preview.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <!-- Achievement 1 -->
+          <article
+            class="card cert-card"
+            tabindex="0"
+            role="button"
+            aria-label="Inspect Consistent With Honors certificate"
+            data-title="Consistent With Honors"
+            data-issuer="Mayo Integrated School, Biwang NHS &amp; Columbio NHS"
+            data-date="Elementary to Senior High School (2012 – 2024)"
+            data-image="assets/images/certificates/cert-1.svg"
+            data-description="Graduated as a Consistent With Honors student across Elementary Education (Mayo Integrated School), Junior High School (Biwang National High School), and Senior High School (Columbio National High School)."
+          >
+            <img
+              src="assets/images/certificates/cert-1.svg"
+              alt="Consistent With Honors Academic Award"
+              class="cert-thumb"
+            >
+            <span class="badge" style="align-self: flex-start;">Academic Award</span>
+            <h2>Consistent With Honors</h2>
+            <p class="text-muted">Elementary to Senior High School (2012 &ndash; 2024)</p>
+            <p>Graduated as a Consistent With Honors student across Elementary, Junior High, and Senior High School.</p>
+          </article>
+
+          <!-- Achievement 2 -->
+          <article
+            class="card cert-card"
+            tabindex="0"
+            role="button"
+            aria-label="Inspect Best in Culminating Activity award"
+            data-title="Best in Culminating Activity"
+            data-issuer="Columbio National High School"
+            data-date="Senior High School (2022 – 2024)"
+            data-image="assets/images/certificates/cert-2.svg"
+            data-description="Awarded Best in Culminating Activity during Senior High School at Columbio National High School for outstanding creativity, teamwork, and presentation excellence."
+          >
+            <img
+              src="assets/images/certificates/cert-2.svg"
+              alt="Best in Culminating Activity Award"
+              class="cert-thumb"
+            >
+            <span class="badge" style="align-self: flex-start;">Special Recognition</span>
+            <h2>Best in Culminating Activity</h2>
+            <p class="text-muted">Senior High School &bull; Columbio NHS</p>
+            <p>Honored for standout performance and creativity during the Senior High School culminating activity.</p>
+          </article>
+
+          <!-- Achievement 3 -->
+          <article
+            class="card cert-card"
+            tabindex="0"
+            role="button"
+            aria-label="Inspect Certified Lash Tech and Makeup Artist certificate"
+            data-title="Certified Lash Tech &amp; Makeup Artist"
+            data-issuer="Professional Beauty &amp; Styling Certification"
+            data-date="Certified Specialist"
+            data-image="assets/images/certificates/cert-3.svg"
+            data-description="Completed formal training and certification as both a Lash Technician Artist and Makeup Artist, enabling freelance creative work that helps support my family while studying."
+          >
+            <img
+              src="assets/images/certificates/cert-3.svg"
+              alt="Certified Lash Tech and Makeup Artist Certificate"
+              class="cert-thumb"
+            >
+            <span class="badge" style="align-self: flex-start;">Certification</span>
+            <h2>Certified Lash Tech &amp; Makeup Artist</h2>
+            <p class="text-muted">Professional Skills Certification</p>
+            <p>Certified in professional lash artistry and makeup services, supporting my journey as a student breadwinner.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Certificate Lightbox Modal (js/gallery.js) -->
+  <div class="modal-backdrop" id="certModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="certModalTitle">
+    <div class="modal-content">
+      <button type="button" class="modal-close" id="certModalClose" aria-label="Close certificate preview">&times;</button>
+      <img id="certModalImg" src="" alt="" style="width: 100%; border-radius: var(--radius-md); margin-bottom: var(--space-md);">
+      <h2 id="certModalTitle" style="font-size: 1.5rem;"></h2>
+      <p id="certModalMeta" class="text-muted" style="margin-block: 0.35rem 0.85rem;"></p>
+      <p id="certModalDesc"></p>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Maraiza U. Pigkaulan. Built with HTML5, CSS3 &amp; Vanilla JavaScript.</p>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll back to top">&uarr;</button>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/sunset.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
