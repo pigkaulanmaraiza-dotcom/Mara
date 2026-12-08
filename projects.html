@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My Projects | Maraiza U. Pigkaulan</title>
-  <meta name="description" content="Academic, web development, and creative projects by Maraiza U. Pigkaulan.">
+  <meta name="description" content="Academic, hardware circuit, web development, and creative projects by Maraiza U. Pigkaulan.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
@@ -54,13 +54,14 @@
           <span class="page-eyebrow">My Projects / Works</span>
           <h1>Featured <span class="text-gradient">Projects &amp; Outputs</span></h1>
           <p class="page-subtitle">
-            Academic, web development, and creative digital outputs. Use the filter buttons below to sort by category.
+            Academic, hardware circuit, web development, and creative digital outputs. Use the filter buttons below to sort by category.
           </p>
         </div>
 
         <!-- Interactive Project Filter Bar (js/projects.js) -->
         <div class="filter-bar" role="group" aria-label="Filter projects by category">
           <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="hardware" aria-pressed="false">Hardware &amp; Circuits</button>
           <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web Development</button>
           <button type="button" class="filter-btn" data-filter="creative" aria-pressed="false">Creative &amp; Media</button>
           <button type="button" class="filter-btn" data-filter="academic" aria-pressed="false">Academic Lab</button>
@@ -86,6 +87,55 @@
                 <li class="badge">CSS3</li>
                 <li class="badge">JavaScript</li>
                 <li class="badge">Responsive UI</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Circuit 1: Power Supply -->
+          <article class="card project-card" data-category="hardware,academic">
+            <img
+              src="assets/images/projects/circuit-power-supply.jpg"
+              alt="Circuit 1: Regulated DC Power Supply unit in clear acrylic enclosure"
+              class="project-thumb"
+              style="object-position: center 62%;"
+            >
+            <div class="project-body">
+              <h2>Circuit 1: Power Supply</h2>
+              <p>
+                Serves as the power supply that takes incoming electrical power and converts it into a steady,
+                safe voltage for the rest of the project. It steps down or regulates the voltage, smooths out
+                electrical noise, and delivers reliable power so sensitive components do not malfunction or get damaged.
+              </p>
+              <p class="project-role"><strong>Role:</strong> BS CpE Student &mdash; Circuit Assembly &amp; Testing</p>
+              <ul class="badge-list" style="margin-top: auto; padding-top: 0.5rem;">
+                <li class="badge">Power Supply</li>
+                <li class="badge">Voltage Regulation</li>
+                <li class="badge">Noise Filtering</li>
+                <li class="badge">CpE Hardware</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Circuit 2: Calculator -->
+          <article class="card project-card" data-category="hardware,academic">
+            <img
+              src="assets/images/projects/circuit-calculator.jpg"
+              alt="Circuit 2: Arduino Calculator with 4x4 keypad and 16x2 LCD display"
+              class="project-thumb"
+            >
+            <div class="project-body">
+              <h2>Circuit 2: Calculator</h2>
+              <p>
+                The calculator circuit that reads numbers and math operations entered by the user through buttons
+                or a keypad. It processes the calculation using logic or processing components and sends signals
+                to show the final answer on a display.
+              </p>
+              <p class="project-role"><strong>Role:</strong> BS CpE Student &mdash; Circuit &amp; Logic Implementation</p>
+              <ul class="badge-list" style="margin-top: auto; padding-top: 0.5rem;">
+                <li class="badge">Arduino Uno</li>
+                <li class="badge">4x4 Keypad</li>
+                <li class="badge">16x2 LCD Display</li>
+                <li class="badge">Digital Logic</li>
               </ul>
             </div>
           </article>
